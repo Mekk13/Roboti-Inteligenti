@@ -16,6 +16,7 @@ def server_program():
         server_socket.bind((host, port))
 
         server_socket.listen()
+
         conn, address = server_socket.accept()
         
         conn.setblocking(0)

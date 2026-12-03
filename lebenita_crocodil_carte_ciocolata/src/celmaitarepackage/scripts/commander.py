@@ -90,7 +90,7 @@ def sosea(msg):
     elif local_command == 'screenshot':
         if local_command != command:
             frame = curr_frame
-            cv2.imwrite("~/images/treasure.jpg", frame)
+            cv2.imwrite("/home/pi/images/treasure.jpg", frame)
     elif local_command == '':
         if command !=local_command :
             vel_msg.x = 0 
